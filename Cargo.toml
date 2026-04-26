@@ -1,0 +1,8 @@
+[package]
+name = "radix"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bgpkit-parser = "0.16.0"
+radix_trie = "0.3.0"
